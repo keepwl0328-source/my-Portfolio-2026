@@ -1,0 +1,15 @@
+# 忽略系统文件
+.DS_Store
+Thumbs.db
+
+# 忽略开发环境配置
+.env
+.env.local
+
+# 忽略编辑器配置
+.vscode/
+.idea/
+
+# 如果您以后用了 npm，忽略 node_modules
+node_modules/
+dist/
